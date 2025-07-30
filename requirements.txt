@@ -1,0 +1,15 @@
+apeye==1.4.1
+apeye-core==1.1.5
+certifi==2025.7.14
+charset-normalizer==3.4.2
+domdf_python_tools==3.10.0
+idna==3.10
+lxml==6.0.0
+natsort==8.4.0
+packaging==25.0
+pathlib==1.0.1
+platformdirs==4.3.8
+pypi-json==0.4.0
+requests==2.32.4
+typing_extensions==4.14.1
+urllib3==2.5.0
