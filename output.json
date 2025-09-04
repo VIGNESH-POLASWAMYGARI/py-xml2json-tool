@@ -1,0 +1,2996 @@
+{
+    "pm": {
+        "@attributes": {
+            "{http://www.w3.org/2001/XMLSchema-instance}noNamespaceSchemaLocation": "http://www.s1000d.org/S1000D_4-1/xml_schema_flat/pm.xsd"
+        },
+        "identAndStatusSection": {
+            "pmAddress": {
+                "pmIdent": {
+                    "pmCode": {
+                        "@attributes": {
+                            "modelIdentCode": "HON55939",
+                            "pmIssuer": "55939",
+                            "pmNumber": "A0093",
+                            "pmVolume": "00"
+                        }
+                    },
+                    "language": {
+                        "@attributes": {
+                            "countryIsoCode": "US",
+                            "languageIsoCode": "sx"
+                        }
+                    },
+                    "issueInfo": {
+                        "@attributes": {
+                            "inWork": "00",
+                            "issueNumber": "001"
+                        }
+                    }
+                },
+                "pmAddressItems": {
+                    "issueDate": {
+                        "@attributes": {
+                            "day": "30",
+                            "month": "06",
+                            "year": "2022"
+                        }
+                    },
+                    "pmTitle": {
+                        "#text": "FZ-400 Digital Flight Control Computer"
+                    },
+                    "shortPmTitle": {
+                        "#text": "7004126"
+                    },
+                    "externalPubCode": [
+                        {
+                            "@attributes": {
+                                "pubCodingScheme": "CMM"
+                            },
+                            "#text": "27-05-15"
+                        },
+                        {
+                            "@attributes": {
+                                "pubCodingScheme": "CMP"
+                            }
+                        },
+                        {
+                            "@attributes": {
+                                "pubCodingScheme": "IntDoc"
+                            },
+                            "#text": "D200810000028"
+                        }
+                    ]
+                }
+            },
+            "pmStatus": {
+                "@attributes": {
+                    "issueType": "new"
+                },
+                "security": {
+                    "@attributes": {
+                        "securityClassification": "01"
+                    }
+                },
+                "dataRestrictions": {
+                    "restrictionInstructions": {
+                        "dataDistribution": {},
+                        "exportControl": {
+                            "@attributes": {
+                                "exportRegulationType": "EAR",
+                                "governmentAuthority": "US"
+                            },
+                            "exportRegistrationStmt": {
+                                "simplePara": [
+                                    {
+                                        "#text": "These items are controlled by the U.S. government and\nauthorized for export only to the country of ultimate destination\nfor use by the ultimate consignee or end-user(s) herein identified.\nThey may not be resold, transferred, or otherwise disposed of, to\nany other country or to any person other than the authorized ultimate\nconsignee or end-user(s), either in their original form or after being\nincorporated into other items, without first obtaining approval from\nthe U.S. government or as otherwise authorized by U.S. law and regulations."
+                                    },
+                                    {
+                                        "#text": "ECCN: 7E994."
+                                    }
+                                ]
+                            },
+                            "exportRegistrationCode": {
+                                "@attributes": {
+                                    "exportRegulationCodeType": "ECCN"
+                                },
+                                "#text": "7E994"
+                            }
+                        }
+                    },
+                    "restrictionInfo": {
+                        "copyright": {
+                            "copyrightPara": {
+                                "#text": "\u00a9 Honeywell International Inc. Do not\ncopy without express permission of Honeywell."
+                            }
+                        }
+                    }
+                },
+                "logo": {
+                    "symbol": {
+                        "@attributes": {
+                            "infoEntityIdent": "ICN-99193-0000662948-001-01"
+                        }
+                    }
+                },
+                "responsiblePartnerCompany": {
+                    "@attributes": {
+                        "enterpriseCode": "97896"
+                    }
+                },
+                "originator": {
+                    "@attributes": {
+                        "enterpriseCode": "97896"
+                    }
+                },
+                "applic": {
+                    "displayText": {
+                        "simplePara": {
+                            "#text": "ALL"
+                        }
+                    }
+                },
+                "brexDmRef": {
+                    "dmRef": {
+                        "dmRefIdent": {
+                            "dmCode": {
+                                "@attributes": {
+                                    "assyCode": "00",
+                                    "disassyCode": "00",
+                                    "disassyCodeVariant": "A",
+                                    "infoCode": "022",
+                                    "infoCodeVariant": "A",
+                                    "itemLocationCode": "D",
+                                    "modelIdentCode": "HONAERO",
+                                    "subSubSystemCode": "0",
+                                    "subSystemCode": "0",
+                                    "systemCode": "00",
+                                    "systemDiffCode": "A"
+                                }
+                            }
+                        }
+                    }
+                },
+                "qualityAssurance": {
+                    "firstVerification": {
+                        "@attributes": {
+                            "verificationType": "tabtop"
+                        }
+                    }
+                }
+            }
+        },
+        "content": {
+            "pmEntry": [
+                {
+                    "@attributes": {
+                        "pmEntryType": "pmt51"
+                    },
+                    "pmEntryTitle": {
+                        "#text": "Front matter"
+                    },
+                    "pmEntry": [
+                        {
+                            "pmEntryTitle": {
+                                "#text": "Configuration"
+                            },
+                            "dmRef": {
+                                "dmRefIdent": {
+                                    "dmCode": {
+                                        "@attributes": {
+                                            "assyCode": "15",
+                                            "disassyCode": "00",
+                                            "disassyCodeVariant": "A",
+                                            "infoCode": "020",
+                                            "infoCodeVariant": "A",
+                                            "itemLocationCode": "C",
+                                            "modelIdentCode": "HON55939",
+                                            "subSubSystemCode": "5",
+                                            "subSystemCode": "0",
+                                            "systemCode": "27",
+                                            "systemDiffCode": "EAA"
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "pmEntryTitle": {
+                                "#text": "Copyright statements"
+                            },
+                            "dmRef": [
+                                {
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "021",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "4",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "A"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "021",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "pmEntryTitle": {
+                                "#text": "Change record"
+                            },
+                            "dmRef": {
+                                "dmRefIdent": {
+                                    "dmCode": {
+                                        "@attributes": {
+                                            "assyCode": "15",
+                                            "disassyCode": "01",
+                                            "disassyCodeVariant": "A",
+                                            "infoCode": "003",
+                                            "infoCodeVariant": "A",
+                                            "itemLocationCode": "C",
+                                            "modelIdentCode": "HON55939",
+                                            "subSubSystemCode": "5",
+                                            "subSystemCode": "0",
+                                            "systemCode": "27",
+                                            "systemDiffCode": "A"
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "pmEntryTitle": {
+                                "#text": "Technical standard record"
+                            },
+                            "dmRef": {
+                                "dmRefIdent": {
+                                    "dmCode": {
+                                        "@attributes": {
+                                            "assyCode": "15",
+                                            "disassyCode": "00",
+                                            "disassyCodeVariant": "A",
+                                            "infoCode": "008",
+                                            "infoCodeVariant": "A",
+                                            "itemLocationCode": "C",
+                                            "modelIdentCode": "HON55939",
+                                            "subSubSystemCode": "5",
+                                            "subSystemCode": "0",
+                                            "systemCode": "27",
+                                            "systemDiffCode": "EAA"
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "pmEntryTitle": {
+                                "#text": "Introduction"
+                            },
+                            "dmRef": [
+                                {
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "4",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "A"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "275",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "4",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "A"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-012-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-013-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "D",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "A"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-016-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-017-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "J",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-018-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "K",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-019-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "M",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99F-020-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "L",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@attributes": {
+                        "pmEntryType": "pmt52"
+                    },
+                    "pmEntryTitle": {
+                        "#text": "Functional and technical descriptions"
+                    },
+                    "pmEntry": [
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt53"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Description of function"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "pmEntryTitle": {
+                                "#text": "Detailed Description"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-010-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "D",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-011-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "E",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-012-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "F",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-013-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "G",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-014-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "H",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-015-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "I",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-016-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "J",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt54"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Technical description"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "040",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-003-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-004-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-005-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-006-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "D",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-007-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "E",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-008-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "F",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-870-009-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "100",
+                                                "infoCodeVariant": "G",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ],
+                            "<cyfunction ProcessingInstruction at 0x000002156AD81600>": {
+                                "#text": "Caret -2"
+                            }
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt57"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Diagrams and schematics"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-005-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "050",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "054",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "051",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-003-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "053",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-004-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "057",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-005-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "057",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-006-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "057",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-007-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "057",
+                                                "infoCodeVariant": "D",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-008-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "057",
+                                                "infoCodeVariant": "E",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-009-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "057",
+                                                "infoCodeVariant": "F",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@attributes": {
+                        "pmEntryType": "pmt58"
+                    },
+                    "pmEntryTitle": {
+                        "#text": "Maintenance and servicing"
+                    },
+                    "pmEntry": [
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt59"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Task sets"
+                            },
+                            "dmRef": {
+                                "dmRefIdent": {
+                                    "dmCode": {
+                                        "@attributes": {
+                                            "assyCode": "00",
+                                            "disassyCode": "00",
+                                            "disassyCodeVariant": "A",
+                                            "infoCode": "028",
+                                            "infoCodeVariant": "A",
+                                            "itemLocationCode": "C",
+                                            "modelIdentCode": "HONAERO",
+                                            "subSubSystemCode": "0",
+                                            "subSystemCode": "4",
+                                            "systemCode": "00",
+                                            "systemDiffCode": "A"
+                                        }
+                                    }
+                                }
+                            }
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt62"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Servicing"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-009-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "250",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-100-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "250",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-100-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "250",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-100-003-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "250",
+                                                "infoCodeVariant": "D",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-100-004-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "250",
+                                                "infoCodeVariant": "E",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt63"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Examination, test, checks and fault isolation"
+                            },
+                            "pmEntry": [
+                                {
+                                    "pmEntryTitle": {
+                                        "#text": "Examination and checks"
+                                    },
+                                    "dmRef": [
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-99C-011-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "00",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "300",
+                                                        "infoCodeVariant": "A",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HONAERO",
+                                                        "subSubSystemCode": "0",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "00",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-210-001-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "300",
+                                                        "infoCodeVariant": "A",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-210-002-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "300",
+                                                        "infoCodeVariant": "B",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-210-003-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "300",
+                                                        "infoCodeVariant": "C",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-210-004-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "361",
+                                                        "infoCodeVariant": "A",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    ]
+                                },
+                                {
+                                    "pmEntryTitle": {
+                                        "#text": "Test and fault isolation"
+                                    },
+                                    "dmRef": [
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-99C-003-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "00",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "400",
+                                                        "infoCodeVariant": "A",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HONAERO",
+                                                        "subSubSystemCode": "0",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "00",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-810-001-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "400",
+                                                        "infoCodeVariant": "B",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-810-002-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "322",
+                                                        "infoCodeVariant": "A",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        },
+                                        {
+                                            "@attributes": {
+                                                "authorityDocument": "27-05-15-810-003-A01"
+                                            },
+                                            "dmRefIdent": {
+                                                "dmCode": {
+                                                    "@attributes": {
+                                                        "assyCode": "15",
+                                                        "disassyCode": "00",
+                                                        "disassyCodeVariant": "A",
+                                                        "infoCode": "420",
+                                                        "infoCodeVariant": "A",
+                                                        "itemLocationCode": "C",
+                                                        "modelIdentCode": "HON55939",
+                                                        "subSubSystemCode": "5",
+                                                        "subSystemCode": "0",
+                                                        "systemCode": "27",
+                                                        "systemDiffCode": "EAA"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt64"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Disconnect, remove and disassemble procedures"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-007-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "500",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-012-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "500",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-013-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "530",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-014-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "530",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-015-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "530",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-000-016-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "06",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "530",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt65"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Repair instructions"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-013-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "600",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "600",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "600",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-003-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "685",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-004-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-005-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-006-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-007-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "D",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-008-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "E",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-009-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "F",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-010-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "G",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-011-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "H",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-300-012-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "664",
+                                                "infoCodeVariant": "I",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt66"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Assemble, install and reconnect procedures"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-015-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "700",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-400-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "700",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-400-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "710",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-400-003-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "710",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-400-004-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "710",
+                                                "infoCodeVariant": "C",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-400-005-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "06",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "710",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "@attributes": {
+                                "pmEntryType": "pmt67"
+                            },
+                            "pmEntryTitle": {
+                                "#text": "Storage procedures and data"
+                            },
+                            "dmRef": [
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-99C-020-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "800",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-550-001-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "800",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-550-002-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "800",
+                                                "infoCodeVariant": "E",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "0",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-550-003-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "832",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-550-004-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "850",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    "@attributes": {
+                                        "authorityDocument": "27-05-15-550-005-A01"
+                                    },
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "15",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "860",
+                                                "infoCodeVariant": "A",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HON55939",
+                                                "subSubSystemCode": "5",
+                                                "subSystemCode": "0",
+                                                "systemCode": "27",
+                                                "systemDiffCode": "EAA"
+                                            }
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@attributes": {
+                        "pmEntryType": "pmt69"
+                    },
+                    "pmEntryTitle": {
+                        "#text": "Illustrated parts data"
+                    },
+                    "pmEntry": {
+                        "@attributes": {
+                            "pmEntryType": "pmt70"
+                        },
+                        "pmEntryTitle": {
+                            "#text": "IPD Introduction"
+                        },
+                        "pmEntry": [
+                            {
+                                "pmEntryTitle": {
+                                    "#text": "Introduction"
+                                },
+                                "dmRef": {
+                                    "dmRefIdent": {
+                                        "dmCode": {
+                                            "@attributes": {
+                                                "assyCode": "00",
+                                                "disassyCode": "00",
+                                                "disassyCodeVariant": "A",
+                                                "infoCode": "018",
+                                                "infoCodeVariant": "B",
+                                                "itemLocationCode": "C",
+                                                "modelIdentCode": "HONAERO",
+                                                "subSubSystemCode": "0",
+                                                "subSystemCode": "4",
+                                                "systemCode": "00",
+                                                "systemDiffCode": "A"
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            {
+                                "@attributes": {
+                                    "pmEntryType": "pmt71"
+                                },
+                                "pmEntryTitle": {
+                                    "#text": "Illustrated Parts Data"
+                                },
+                                "dmRef": [
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "00",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "01",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "01",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "B",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "01",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "C",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "01",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "D",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "01",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "E",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "02",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "02",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "B",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "02",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "C",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "02",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "D",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "02",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "E",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "03",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "03",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "B",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "03",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "C",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "03",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "D",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "03",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "E",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "04",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "04",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "B",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "04",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "C",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "04",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "D",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "04",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "E",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "05",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "05",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "B",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "05",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "C",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "05",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "D",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "05",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "E",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "05",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "F",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "06",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "07",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "08",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "09",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "10",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "11",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "12",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "13",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    },
+                                    {
+                                        "dmRefIdent": {
+                                            "dmCode": {
+                                                "@attributes": {
+                                                    "assyCode": "15",
+                                                    "disassyCode": "14",
+                                                    "disassyCodeVariant": "A",
+                                                    "infoCode": "941",
+                                                    "infoCodeVariant": "A",
+                                                    "itemLocationCode": "D",
+                                                    "modelIdentCode": "HON55939",
+                                                    "subSubSystemCode": "5",
+                                                    "subSystemCode": "0",
+                                                    "systemCode": "27",
+                                                    "systemDiffCode": "EAA"
+                                                }
+                                            }
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

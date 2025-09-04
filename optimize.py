@@ -1,10 +1,10 @@
 from lxml import etree
+import re
 from pathlib import Path
 import json
-import re
 
 class XMLPreprocessor:
-    def __init__(self, filepath: Path, xsdfolder: Path = Path('graphic_folder_name')):
+    def __init__(self, filepath: Path, xsdfolder: Path = Path('42')):
         self.filepath = filepath
         self.xml_root = None
         if self.is_valid_xml():
@@ -60,18 +60,31 @@ class XMLPreprocessor:
 
     def validate_schema(self, xml_root: etree._Element, xsdfolder: Path):
         xsi_ns = xml_root.nsmap.get("xsi")
-        schema_loc = xml_root.attrib.get(f"{{{xsi_ns}}}noNamespaceSchemaLocation")
-        if not schema_loc:
-            raise ValueError("Schema location not found")
+        if not xsi_ns:
+            raise ValueError("XSI namespace not found in XML")
 
-        xsd_path = xsdfolder / Path(schema_loc).name
+        # Try both schema location attributes
+        schema_loc = (
+            xml_root.attrib.get(f"{{{xsi_ns}}}noNamespaceSchemaLocation")
+            or xml_root.attrib.get(f"{{{xsi_ns}}}schemaLocation")
+        )
+        if not schema_loc:
+            raise ValueError("Schema location not found in XML")
+
+        # If schemaLocation contains namespace + file pairs, take only the file path
+        parts = schema_loc.split()
+        schema_file = parts[-1] if len(parts) > 1 else parts[0]
+
+        xsd_path = xsdfolder / Path(schema_file).name
         try:
             xsd_doc = etree.parse(str(xsd_path))
             schema = etree.XMLSchema(xsd_doc)
             schema.assertValid(xml_root)
             print("Schema validated successfully")
-        except Exception:
+        except Exception as e:
+            print("Schema validation failed:", e)
             raise SyntaxError("Schema validation failed")
+
 
 class XMLToJSON:
     def convert(self, xml_root: etree._Element):
